@@ -1,0 +1,11 @@
+streamlit
+pandas
+plotly
+altair
+folium
+streamlit-folium
+pydeck
+scikit-learn
+requests
+openpyxl
+python-dotenv

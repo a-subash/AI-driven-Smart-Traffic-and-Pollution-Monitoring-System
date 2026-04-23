@@ -1,0 +1,16 @@
+date,area,traffic_volume,aqi_level,temperature,humidity,weather_condition
+2024-05-01,Downtown,250,75,28,50,Clear
+2024-05-02,Downtown,265,80,29,52,Clear
+2024-05-03,Downtown,300,105,30,55,Haze
+2024-05-04,Downtown,210,65,26,48,Partly Cloudy
+2024-05-05,Downtown,180,60,25,45,Rain
+2024-05-01,Uptown,150,55,27,49,Clear
+2024-05-02,Uptown,160,60,28,50,Clear
+2024-05-03,Uptown,145,50,26,45,Clear
+2024-05-04,Uptown,190,70,29,52,Haze
+2024-05-05,Uptown,130,45,25,42,Rain
+2024-05-01,Suburbs,80,35,26,42,Clear
+2024-05-02,Suburbs,95,45,28,48,Clear
+2024-05-03,Suburbs,120,60,29,50,Partly Cloudy
+2024-05-04,Suburbs,85,40,26,40,Clear
+2024-05-05,Suburbs,70,30,24,38,Rain
